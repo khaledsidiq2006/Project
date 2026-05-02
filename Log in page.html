@@ -1,0 +1,126 @@
+<html>
+<head> 
+<title>The login page</title>
+
+<style>
+body {
+  background-image:url(space.jpg);
+  color: white;
+  font-family: Arial;
+  margin: 0;
+  padding: 20px;
+}
+
+/* الهيدر */
+#Header1st {
+  text-align: center;
+  color: #38bdf8;
+  background-color: #1e293b;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* الفورم */
+form {
+  max-width: 400px;
+  margin: auto;
+}
+
+/* الـ input */
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #1e293b;
+  color: white;
+}
+
+/* الراديو والـ checkbox */
+input[type="radio"],
+input[type="checkbox"] {
+  margin-top: 10px;
+}
+
+/* الزرار */
+button {
+  background-color: #3b82f6;
+  color: white;
+  padding: 10px;
+ 
+  width: 100%;
+  border-radius: 8px;
+  font-size: 16px;
+ 
+}
+
+/* تأثير عند المرو
+
+/* الصورة */
+.center-img {
+  display: block;
+  margin: 20px auto;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1 id="Header1st">LOGIN INFORMATION</h1>
+
+<form action="Page 1.html">
+
+<label>Enter your first name:</label>
+<input type="text" name="1stname">
+
+<label>Password</label>
+<input type="password" name="user_pass">
+
+<h3> choose your department</h3>
+
+<label>computer science department</label>
+<input type="radio" name="subject" value="computer"><br>
+
+<label>Mechanics department</label>
+<input type="radio" name="subject" value="mechanics"><br>
+
+<label>Geomatics department</label>
+<input type="radio" name="subject" value="Geomatics"><br>
+
+<label>Electricity department</label>
+<input type="radio" name="subject" value="Electricity"><br>
+
+<label>civil department</label>
+<input type="radio" name="subject" value="civil"><br>
+
+<label>Architecture department</label>
+<input type="radio" name="subject" value="Architecture"><br>
+
+<hr>
+
+<img src="black-hole.jpg" width="200" class="center-img">
+
+<h3>choose your preferable subject</h3>
+
+<label>physics </label>
+<input type="checkbox" name="science" value="physics"><br>
+
+<label>Maths </label>
+<input type="checkbox" name="science" value="mathematics"><br>
+
+<label>Chemistry</label>
+<input type="checkbox" name="science" value="chemistry"><br>
+
+<label>Statics </label>
+<input type="checkbox" name="science" value="mechanics"><br><br>
+
+<button type="submit"> SUBMIT</button>
+
+</form>
+
+</body>
+</html>
